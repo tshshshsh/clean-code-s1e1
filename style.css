@@ -18,8 +18,9 @@
 }
 
 @media (max-width:768px) {
-.about { text-align: center;
-}
+  .about {
+    text-align: center;
+  }
 }
 .container {
   display: block;
@@ -116,7 +117,7 @@
   font-size: 18px;
   width: 226px;
 }
-.task-list__item >  .input {
+.task-list__item > .input {
   width: 226px
 }
 .button.delete .delete__icon {
