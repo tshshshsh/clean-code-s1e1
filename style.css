@@ -36,15 +36,15 @@
   display: flex;
 }
 .task-list {
-  margin:0;
+  margin: 0;
   padding: 0px;
 }
 .task-list__item, .task-list__title {
-  list-style:none;
+  list-style: none;
 }
 .checkbox,
 .input,.button{
-  outline:none;
+  outline: none;
 }
 .button {
   background: none;
@@ -137,14 +137,14 @@
 
 /* Edit Task */
 .task-list__item .input {
-  display:none
+  display: none
 }
 
 .task-list__item.edit-mode .input {
-  display:inline-block;
-  width:224px
+  display: inline-block;
+  width: 224px
 }
 
 .task-list__item.edit-mode .task__label {
-  display:none;
+  display: none;
 }
