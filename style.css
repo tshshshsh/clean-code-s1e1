@@ -39,11 +39,13 @@
   margin: 0;
   padding: 0px;
 }
-.task-list__item, .task-list__title {
+.task-list__item,
+.task-list__title {
   list-style: none;
 }
 .checkbox,
-.input,.button{
+.input,
+.button {
   outline: none;
 }
 .button {
