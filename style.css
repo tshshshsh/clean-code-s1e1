@@ -13,7 +13,7 @@ body {
 .about img {
   width: 100%;
 }
-.about .more-inf {
+.about .more-info {
   font-family: fantasy, cursive;
 }
 
@@ -21,7 +21,7 @@ body {
 .about { text-align: center;
 }
 }
-.centered-main-page-element {
+.container {
   display: block;
   width: 500px;
   margin: 0 auto 0;
