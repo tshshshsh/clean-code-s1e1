@@ -13,7 +13,7 @@
 .about__img {
   width: 100%;
 }
-.about .more-info {
+.about__link {
   font-family: fantasy, cursive;
 }
 
@@ -22,25 +22,26 @@
     text-align: center;
   }
 }
-.container {
+.todo {
   display: block;
   width: 500px;
   margin: 0 auto 0;
 }
-.task {
+.task__label,
+.task__input,
+.todo__input {
   width: 56%;
   display: inline-block;
   flex-grow: 1;
 }
-.task__row-wrapper {
+.todo__input-group {
   display: flex;
 }
-.task-list {
+.todo__list {
   margin: 0;
   padding: 0px;
 }
-.task-list__item,
-.task-list__title {
+.task {
   list-style: none;
 }
 .checkbox,
@@ -61,8 +62,7 @@
   color: #3a3a3a;
 }
 /* Heading */
-.task-list__title,
-.new-task__label {
+.todo__title {
   color: #333;
   font-weight: 700;
   font-size: 15px;
@@ -88,16 +88,16 @@
 }
 
 /* New Task */
-.new-task__label {
+.todo__label {
   display: block;
   margin: 0 0 20px;
 }
-.input#new-task {
+.todo__input {
   width: 318px;
 }
 
 /* Task list */
-.task-list__item {
+.task {
   overflow: hidden;
   padding: 20px 0;
   border-bottom: 1px solid #eee;
@@ -106,47 +106,47 @@
   justify-content: space-between;
   align-items: center;
 }
-.task-list__item > * {
+.task > * {
   vertical-align: middle;
 }
 
-.task-list__item > .checkbox {
+.task__checkbox {
   margin: 0 10px;
 }
-.task-list__item > .task__label {
+.task__label {
   padding-left: 10px;
   box-sizing: border-box;
   font-size: 18px;
   width: 226px;
 }
-.task-list__item > .input {
+.task__input {
   width: 226px;
 }
-.button.delete .delete__icon {
+.button--delete .button__icon {
   height: 2em;
   transform: rotateZ(45deg);
   transition: transform 200ms ease-in;
 }
-.button.delete .delete__icon:hover {
+.button--delete .button__icon:hover {
   transform: rotateZ(0);
 }
 
 /* Completed */
-#completed-tasks .task__label {
+.todo__list--completed .task__label {
   text-decoration: line-through;
   color: #888;
 }
 
 /* Edit Task */
-.task-list__item .input {
+.task__input {
   display: none;
 }
 
-.task-list__item.edit-mode .input {
+.task--edit .task__input {
   display: inline-block;
   width: 224px;
 }
 
-.task-list__item.edit-mode .task__label {
+.task--edit .task__label {
   display: none;
 }
